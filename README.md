@@ -25,10 +25,37 @@ Aplikasi ini memungkinkan pengguna untuk memasukkan beberapa jenis tagihan bulan
 
 ---
 
-## 🚀 Cara Menjalankan Aplikasi
-1. Pastikan Flutter sudah terinstall di perangkat.
-2. Clone repository:
-   ```bash
+✅ Fitur Aplikasi (Versi Lengkap & Profesional)
+Input Tagihan
+Pengguna bisa memasukkan nominal tagihan seperti listrik, air, internet, atau biaya lainnya.
+Total Otomatis
+Sistem menjumlahkan seluruh tagihan secara otomatis tanpa perhitungan manual.
+Validasi Input
+Aplikasi memastikan bahwa nilai yang dimasukkan benar (tidak kosong atau bukan angka).
+Reset Form
+Menyediakan tombol untuk menghapus seluruh input dan kembali ke kondisi awal.
+UI Sederhana & Responsif
+Tampilan clean, mudah dipahami, dan nyaman digunakan.
+Real-Time Update
+Total berubah secara otomatis setiap 
+kali pengguna mengubah nilai input.
+
+🚀 Cara Menjalankan Aplikasi
+Ikuti langkah berikut untuk menjalankan aplikasi Flutter ini:
+Pastikan Flutter sudah terinstal
+Cek dengan perintah:
+flutter --version
+Clone repository ini
+git clone https://github.com/Aping2704/menghitung-tagihan-bulanan.git
+Masuk ke direktori project
+cd menghitung-tagihan-bulanan
+Install dependencies
+flutter pub get
+Jalankan aplikasi
+flutter run
+Jika ingin menjalankan pada perangkat tertentu (misalnya Android), gunakan:
+flutter devices
+flutter run -d <device_id>
    git clone https://github.com/Aping2704/menghitung-tagihan-bulanan.git
 
 
